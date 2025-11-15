@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Larry Ellison — Profile</title>
+  <style>
+    :root{--bg:#020202;--gold:#d4af37;--muted:#c0c0c0;--card:#121212;--radius:16px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:linear-gradient(180deg,#040404,#0c0c0c);color:#eee;font-family:Inter,system-ui,Arial}
+    .wrap{max-width:920px;margin:36px auto;padding:22px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#f6d98a);display:flex;align-items:center;justify-content:center;color:#111;font-weight:800}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px}
+    nav a:hover{background:rgba(255,255,255,0.03);color:#fff}
+    .profile{display:grid;grid-template-columns:320px 1fr;gap:22px;margin-top:26px}
+    .photo{background:var(--card);border-radius:14px;padding:8px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    .photo img{width:100%;height:100%;object-fit:cover;border-radius:10px;transition:transform .6s}
+    .photo:hover img{transform:scale(1.05)}
+    .info{padding:12px}
+    .name{font-size:22px;font-weight:800;color:#fff}
+    .role{color:var(--muted);margin-top:6px}
+    .bio{margin-top:12px;color:var(--muted);line-height:1.6}
+    .stats{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .stat{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:12px;border-radius:12px;min-width:130px;border:1px solid rgba(255,255,255,0.03)}
+    .stat .label{color:var(--muted);font-size:13px}
+    .stat .value{font-weight:800;margin-top:6px;color:var(--gold)}
+    .btns{margin-top:18px;display:flex;gap:10px}
+    .btn{padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:700}
+    .btn-back{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .btn-primary{background:linear-gradient(90deg,var(--gold),#f0d37f);color:#111}
+
+    @media (max-width:820px){
+      .profile{grid-template-columns:1fr;padding:8px}
+      .photo{height:320px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">LE</div>
+        <div>
+          <div style="font-weight:800">Larry Ellison</div>
+          <div style="color:var(--muted);font-size:13px">Founder — Oracle</div>
+        </div>
+      </div>
+      <nav>
+        <a href="Influence.html">Home</a>
+        <a href="elon.html">Elon</a>
+        <a href="mark.html">Mark</a>
+      </nav>
+    </header>
+
+    <main class="profile">
+      <div class="photo">
+        <img src="Larry1.png.jpeg" alt="Larry Ellison">
+      </div>
+
+      <div class="info">
+        <div class="name">Larry Ellison</div>
+        <div class="role">Co-founder & former CEO — Oracle</div>
+
+        <p class="bio">
+          Larry Ellison co-founded Oracle and built it into one of the world’s largest enterprise software companies.
+          As of October 2025, Larry Ellison's net worth is estimated to be over $340 billion, positioning him as one of the wealthiest people in the world. 
+Biography
+Island of Lanai: In 2012, Ellison purchased 98% of the Hawaiian island of Lanai and moved there permanently in 2020, focusing on sustainability projects.
+Philanthropy: Ellison has committed to donating 95% of his fortune through the Ellison Institute of Technology, which funds research into global issues like healthcare and AI. 
+Notable personal life details
+Ellison is known for his extravagant lifestyle, which includes owning multiple yachts, exotic cars, and a vast real estate portfolio.
+An avid sailor, his team, BMW Oracle Racing, won the America's Cup in 2010 and Oracle Team USA won again in 2013. 
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="label">Net worth</div>
+            <div class="value">$340(Billion)</div>
+          </div>
+          <div class="stat">
+            <div class="label">Primary company</div>
+            <div class="value">Oracle</div>
+          </div>
+          <div class="stat">
+            <div class="label">Country</div>
+            <div class="value">United States</div>
+          </div>
+        </div>
+
+        <div class="btns">
+          <a class="btn btn-back" href="Influence.html">Back to Home</a>
+          <a class="btn btn-primary" href="https://www.oracle.com">Follow (placeholder)</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

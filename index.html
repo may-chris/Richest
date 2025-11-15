@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>3 Richest in the World — Home</title>
+  <style>
+    :root{
+      --bg:white;
+      --card:#0f0f10;
+      --gold:#d4af37;
+      --muted:#bfbfbf;
+      --glass: rgba(255,255,255,0.04);
+      --max-width:1100px;
+      --radius:18px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      background: linear-gradient(180deg, black 0%, #0d0d0d 100%);
+      color: #eee;
+      font-family: Inter,system-ui,Segoe UI,Roboto, "Helvetica Neue", Arial;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    .container{
+      max-width:var(--max-width);
+      margin:40px auto;
+      padding:28px;
+    }
+l
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+
+    .brand{
+      display:flex;
+      gap:14px;
+      align-items:center;
+      text-decoration:none;
+      color:inherit;
+    }
+    .logo{
+      width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#f6d98a);
+      display:flex;align-items:center;justify-content:center;color:#111;font-weight:700;box-shadow:0 6px 18px rgba(213,175,55,0.12);
+    }
+    h1{font-size:20px;letter-spacing:0.6px}
+    p.lead{color:var(--muted);font-size:14px;margin-top:6px}
+
+    nav{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    a.navlink{
+      color:var(--muted);
+      text-decoration:none;
+      padding:8px 14px;
+      border-radius:12px;
+      transition:all .22s ease;
+      font-weight:600;
+    }
+    a.navlink:hover{color:#fff;background:rgba(255,255,255,0.03);transform:translateY(-2px)}
+
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 420px;
+      gap:28px;
+      margin-top:32px;
+      align-items:center;
+    }
+
+    .hero-card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow:0 10px 40px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+      border:1px solid rgba(213,175,55,0.06);
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+      margin-top:18px;
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:14px;
+      overflow:hidden;
+      min-height:220px;
+      position:relative;
+      transition:transform .28s cubic-bezier(.2,.9,.3,1), box-shadow .28s;
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    .card:hover{ transform:translateY(-10px) scale(1.02); box-shadow:0 18px 50px rgba(0,0,0,0.6);}
+
+    .card-img{
+      width:100%;height:140px;object-fit:cover;display:block;
+      filter:grayscale(.03) contrast(.98);
+    }
+    .card-body{
+      padding:14px;
+    }
+    .name{font-weight:700;color:#fff}
+    .role{color:var(--muted);font-size:13px;margin-top:6px}
+    .net{margin-top:12px;color:var(--gold);font-weight:800}
+
+    .cta{
+      display:flex;gap:12px;margin-top:14px;
+    }
+    .btn{
+      border-radius:12px;padding:10px 14px;font-weight:700;text-decoration:none;
+      display:inline-block;
+    }
+    .btn-primary{background:linear-gradient(90deg,var(--gold),#f0d37f);color:#111}
+    .btn-outline{border:1px solid rgba(255,255,255,0.06);color:var(--muted);background:transparent}
+
+    footer{margin-top:36px;color:var(--muted);font-size:13px;text-align:center;padding:18px 0}
+
+    /* responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(1,1fr)}
+    }
+
+    /* shimmer accent */
+    .accent{
+      position:absolute;right:-30px;top:-28px;padding:8px 16px;border-radius:12px;background:linear-gradient(90deg,var(--gold),#f6d98a);
+      color:#111;font-weight:800;transform:rotate(12deg);box-shadow:0 10px 40px rgba(212,172,42,0.12);
+      font-size:12px;
+    }
+
+    /* small card image hover zoom */
+    .card-img-wrap{overflow:hidden;height:140px}
+    .card-img{transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+    .card:hover .card-img{transform:scale(1.08)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <div class="logo">3R</div>
+        <div>
+          <h1>3 Richest in the World</h1>
+          <p class="lead">A modern showcase — profiles, bios, and highlights.</p>
+        </div>
+      </a>
+
+      <nav>
+        <a class="navlink" href="Influence.html">Home</a>
+        <a class="navlink" href="elon.html">Elon Musk</a>
+        <a class="navlink" href="larry.html">Larry Ellison</a>
+        <a class="navlink" href="mark.html">Mark Zuckerberg</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="hero-card">
+        <div style="position:relative;">
+          <div class="accent">LUXURY · 2025</div>
+          <h2 style="font-size:24px">The 3 Richest — Modern Profiles</h2>
+          <p style="color:var(--muted);margin-top:10px;">
+           As of late October 2025, the top three richest people in the world are <b><u>Elon Musk</u></b>, <b><u>Larry Ellison</u></b>, and <b><u>Mark Zuckerberg</u></b>, according to major wealth trackers. Their net worths fluctuate daily based on market conditions. 
+Here are the top three individuals and their primary sources of wealth:
+1. <b><u>Elon Musk</u></b>: Regularly ranked first by multiple sources.
+<b>Source of Wealth</b>: A significant portion of his fortune comes from his ownership stakes in Tesla and SpaceX. He is also involved with several other companies, including X (formerly Twitter), Neuralink, and The Boring Company. 
+2. <b><u>Larry Ellison</u></b>: Consistently ranked in the top three.
+<b>Source of Wealth</b>: He is the co-founder, executive chairman, and chief technology officer of the software giant Oracle. 
+3. <b><u>Mark Zuckerberg</u></b>: Typically ranked third in recent months.
+<b>Source of Wealth</b>: He is the co-founder and CEO of Meta Platforms, the parent company of Facebook, Instagram, and WhatsApp.
+
+          </p>
+
+          <div class="grid">
+            <!-- Elon -->
+            <article class="card">
+              <div class="card-img-wrap">
+                <img class="card-img" src="Musk Blaclk.jpeg" alt="Elon Musk">
+              </div>
+              <div class="card-body">
+                <div class="name">Elon Musk</div>
+                <div class="role">CEO — Tesla / SpaceX</div>
+                <div class="net">Net worth: <span style="color:var(--muted)">($500 Billion Dollars)</span></div>
+                <div class="cta">
+                  <a class="btn btn-primary" href="elon.html">View</a>
+                  <a class="btn btn-outline" href="#about">About</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Larry -->
+            <article class="card">
+              <div class="card-img-wrap">
+                <img class="card-img" src="Larry1.png.jpeg" alt="Larry Ellison">
+              </div>
+              <div class="card-body">
+                <div class="name">Larry Ellison</div>
+                <div class="role">Founder — Oracle</div>
+                <div class="net">Net worth: <span style="color:var(--muted)">$340 (Billion)</span></div>
+                <div class="cta">
+                  <a class="btn btn-primary" href="larry.html">View</a>
+                  <a class="btn btn-outline" href="#about">About</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Mark -->
+            <article class="card">
+              <div class="card-img-wrap">
+                <img class="card-img" src="Zuckbook.jpeg" alt="Mark Zuckerberg">
+              </div>
+              <div class="card-body">
+                <div class="name">Mark Zuckerberg</div>
+                <div class="role">Founder — Meta (Facebook)</div>
+                <div class="net">Net worth: <span style="color:var(--muted)">$216 (Billion)</span></div>
+                <div class="cta">
+                  <a class="btn btn-primary" href="mark.html">View</a>
+                  <a class="btn btn-outline" href="#about">About</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <aside style="padding:22px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);height:fit-content;">
+        <h3 style="color:var(--gold);margin-bottom:8px">Browse Faster</h3>
+        <p style="color:var(--muted);font-size:14px;">Jump straight to each profile</p>
+
+        <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+          <a class="btn btn-primary" href="elon.html">Elon Musk</a>
+          <a class="btn btn-primary" href="larry.html">Larry Ellison</a>
+          <a class="btn btn-primary" href="mark.html">Mark Zuckerberg</a>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:13px;">
+        </div>
+      </aside>
+    </main>
+    <footer>
+      © 2025 — 3 Richest in the World • Copyright Chris's Cipher.
+    </footer>
+  </div>
+</body>
+</html>

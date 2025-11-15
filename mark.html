@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mark Zuckerberg — Profile</title>
+  <style>
+    :root{--bg:#020202;--gold:#d4af37;--muted:#c0c0c0;--card:#121212;--radius:16px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:linear-gradient(180deg,#040404,#0c0c0c);color:#eee;font-family:Inter,system-ui,Arial}
+    .wrap{max-width:920px;margin:36px auto;padding:22px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#f6d98a);display:flex;align-items:center;justify-content:center;color:#111;font-weight:800}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px}
+    nav a:hover{background:rgba(255,255,255,0.03);color:#fff}
+    .profile{display:grid;grid-template-columns:320px 1fr;gap:22px;margin-top:26px}
+    .photo{background:var(--card);border-radius:14px;padding:8px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    .photo img{width:100%;height:100%;object-fit:cover;border-radius:10px;transition:transform .6s}
+    .photo:hover img{transform:scale(1.05)}
+    .info{padding:12px}
+    .name{font-size:22px;font-weight:800;color:#fff}
+    .role{color:var(--muted);margin-top:6px}
+    .bio{margin-top:12px;color:var(--muted);line-height:1.6}
+    .stats{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .stat{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:12px;border-radius:12px;min-width:130px;border:1px solid rgba(255,255,255,0.03)}
+    .stat .label{color:var(--muted);font-size:13px}
+    .stat .value{font-weight:800;margin-top:6px;color:var(--gold)}
+    .btns{margin-top:18px;display:flex;gap:10px}
+    .btn{padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:700}
+    .btn-back{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .btn-primary{background:linear-gradient(90deg,var(--gold),#f0d37f);color:#111}
+
+    @media (max-width:820px){
+      .profile{grid-template-columns:1fr;padding:8px}
+      .photo{height:320px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">MZ</div>
+        <div>
+          <div style="font-weight:800">Mark Zuckerberg</div>
+          <div style="color:var(--muted);font-size:13px">Founder — Meta (Facebook)</div>
+        </div>
+      </div>
+      <nav>
+        <a href="Influence.html">Home</a>
+        <a href="elon.html">Elon</a>
+        <a href="larry.html">Larry</a>
+      </nav>
+    </header>
+
+    <main class="profile">
+      <div class="photo">
+        <img src="Zuckwork.jpeg" alt="Mark Zuckerberg">
+      </div>
+
+      <div class="info">
+        <div class="name">Mark Zuckerberg</div>
+        <div class="role">Founder & CEO — Meta</div>
+
+        <p class="bio">
+          Mark Zuckerberg co-founded Facebook (now Meta) and has been a central figure in social networking and metaverse ambitions.
+          As of October 2025, Mark Zuckerberg's net worth is estimated to be between $216 billion and $258 billion, with his wealth fluctuating based on the value of Meta Platforms stock. He is the co-founder, chairman, and CEO of Meta Platforms, formerly known as Facebook. 
+<b>Biography</b>
+Early life and education
+Birth and family: Mark Elliot Zuckerberg was born on May 14, 1984, in White Plains, New York, and was raised in Dobbs Ferry. His mother, Karen, was a psychiatrist, and his father, Edward, was a dentist.
+Early coding: He showed an aptitude for computers from a young age. At 12, he created a messaging program called "Zucknet" for his father's dental office.
+High school: He attended Phillips Exeter Academy, where he excelled in science and languages and captained the fencing team. He also co-created an early music streaming software called Synapse Media Player.
+Harvard and Facebook's origin: Zuckerberg enrolled at Harvard University in 2002. In his dorm room in February 2004, he launched "Thefacebook" with roommates Eduardo Saverin, Dustin Moskovitz, and Chris Hughes. It was initially a social network exclusively for Harvard students. 
+Meta rebranding: In October 2021, Facebook's parent company was rebranded as Meta Platforms, reflecting Zuckerberg's strategic shift towards the metaverse. 
+Controversies and public scrutiny
+Chan Zuckerberg Initiative (CZI): In 2015, he and his wife, Priscilla Chan, co-founded the Chan Zuckerberg Initiative. CZI focuses on personalized learning, curing disease, and connecting people.
+Family life: He is married to Priscilla Chan, and they have three daughters. 
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="label">Net worth</div>
+            <div class="value">$258(Billion)</div>
+          </div>
+          <div class="stat">
+            <div class="label">Primary company</div>
+            <div class="value">Meta Platforms</div>
+          </div>
+          <div class="stat">
+            <div class="label">Country</div>
+            <div class="value">United States</div>
+          </div>
+        </div>
+
+        <div class="btns">
+          <a class="btn btn-back" href="Influence.html">Back to Home</a>
+          <a class="btn btn-primary" href="https://www.meta.com">Follow (placeholder)</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Elon Musk — Profile</title>
+  <style>
+    :root{--bg:#050505;--gold:#d4af37;--muted:#c1c1c1;--card:#101010;--radius:16px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:linear-gradient(180deg,#030303,#0b0b0b);color:#eee;font-family:Inter,system-ui,Arial}
+    .wrap{max-width:900px;margin:36px auto;padding:22px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#f6d98a);display:flex;align-items:center;justify-content:center;color:#111;font-weight:800}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px}
+    nav a:hover{background:rgba(255,255,255,0.03);color:#fff}
+    .profile{display:grid;grid-template-columns:320px 1fr;gap:22px;margin-top:26px}
+    .photo{background:var(--card);border-radius:14px;padding:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    .photo img{width:100%;height:100%;object-fit:cover;border-radius:10px;transition:transform .6s}
+    .photo:hover img{transform:scale(1.05)}
+    .info{padding:12px}
+    .name{font-size:22px;font-weight:800;color:#fff}
+    .role{color:var(--muted);margin-top:6px}
+    .bio{margin-top:12px;color:var(--muted);line-height:1.6}
+    .stats{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .stat{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:12px;border-radius:12px;min-width:130px;border:1px solid rgba(255,255,255,0.03)}
+    .stat .label{color:var(--muted);font-size:13px}
+    .stat .value{font-weight:800;margin-top:6px;color:var(--gold)}
+    .btns{margin-top:18px;display:flex;gap:10px}
+    .btn{padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:700}
+    .btn-back{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+    .btn-primary{background:linear-gradient(90deg,var(--gold),#f0d37f);color:#111}
+
+    @media (max-width:820px){
+      .profile{grid-template-columns:1fr;padding:8px}
+      .photo{height:320px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">EM</div>
+        <div>
+          <div style="font-weight:800">Elon Musk</div>
+          <div style="color:var(--muted);font-size:13px">Tesla · SpaceX · xAI</div>
+        </div>
+      </div>
+      <nav>
+        <a href="Influence.html">Home</a>
+        <a href="larry.html">Larry</a>
+        <a href="mark.html">Mark</a>
+      </nav>
+    </header>
+
+    <main class="profile">
+      <div class="photo">
+        <img src="https://www.thedailybeast.com/resizer/v2/T63BVZ63MFEHLDKISM7CVQS6FQ.jpg?auth=50b87d025dd863fd6b50f6623aeb660f186865d2c7c333aa2fb5af05c252f7cf&height=900&smart=true&width=1600" alt="Elon Musk">
+      </div>
+
+      <div class="info">
+        <div class="name">Elon Musk</div>
+        <div class="role">CEO of Tesla & SpaceX</div>
+
+        <p class="bio">
+          Entrepreneur and engineer known for founding and scaling companies that push boundaries in electric vehicles, space exploration, and AI.
+          As of October 2025, Elon Musk is the wealthiest person in the world, with an estimated net worth of around $500 billion. This fortune is primarily derived from his ownership stakes in several high-profile technology companies. 
+Net worth overview
+Total Net Worth: Forbes and Bloomberg Billionaires Index estimate his net worth to be approximately $500 billion as of October 2025.
+Asset breakdown:
+SpaceX: The largest contributor to his wealth, with a valuation of roughly $400 billion. He owns a 42% equity stake and holds 79% voting control.
+Tesla: He owns about 12% of the company's stock. Tesla's stock performance significantly impacts his overall net worth.
+xAI and X Corp.: Following xAI's acquisition of X (formerly Twitter) in March 2025, Musk's holdings reflect the combined valuation of the two companies. 
+Early life and education
+Birth: Elon Reeve Musk was born in Pretoria, South Africa, on June 28, 1971.
+Education:
+He moved to Canada at age 17 and enrolled at Queen's University.
+He transferred to the University of Pennsylvania, where he earned bachelor's degrees in physics and economics in 1997.
+Musk later enrolled in a Ph.D. program in applied physics at Stanford University but left after only two days to pursue his entrepreneurial ambitions.
+
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="label">Net worth</div>
+            <div class="value">$500(Billion)</div>
+          </div>
+          <div class="stat">
+            <div class="label">Primary companies</div>
+            <div class="value">Tesla · SpaceX · xAI</div>
+          </div>
+          <div class="stat">
+            <div class="label">Country</div>
+            <div class="value">United States</div>
+          </div>
+        </div>
+
+        <div class="btns">
+          <a class="btn btn-back" href="Influence.html">Back to Home</a>
+          <a class="btn btn-primary" href="https://www.tesla.com">Follow (placeholder)</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
